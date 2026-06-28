@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Brintha M Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+
+background:linear-gradient(135deg,#ffe6f2,#e6f7ff);
+color:#333;
+
+}
+
+
+nav{
+
+background:white;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10;
+box-shadow:0 3px 10px #aaa;
+
+}
+
+
+nav a{
+
+text-decoration:none;
+color:#6a5acd;
+font-weight:bold;
+margin:12px;
+
+}
+
+
+nav a:hover{
+
+color:#ff1493;
+
+}
+
+
+
+header{
+
+height:90vh;
+background:linear-gradient(135deg,#6a5acd,#ff69b4);
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+}
+
+
+.profile{
+
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
+
+}
+
+
+
+header h1{
+
+font-size:45px;
+margin:15px;
+
+}
+
+
+
+section{
+
+background:white;
+margin:25px;
+padding:30px;
+border-radius:20px;
+box-shadow:0 8px 20px #ccc;
+
+}
+
+
+
+h2{
+
+color:#6a5acd;
+margin-bottom:15px;
+
+}
+
+
+
+.card{
+
+background:#f8e8ff;
+padding:15px;
+margin:12px;
+border-radius:12px;
+
+}
+
+
+
+.card:hover{
+
+transform:translateX(10px);
+
+}
+
+
+
+.certificate{
+
+display:inline-block;
+margin:15px;
+text-align:center;
+
+}
+
+
+
+.certificate img{
+
+width:220px;
+height:160px;
+object-fit:cover;
+border-radius:10px;
+
+}
+
+
+
+button{
+
+background:#ff69b4;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:20px;
+cursor:pointer;
+
+}
+
+
+button:hover{
+
+background:#6a5acd;
+
+}
+
+
+
+footer{
+
+background:#6a5acd;
+color:white;
+text-align:center;
+padding:20px;
+
+}
+
+
+
+@media(max-width:600px){
+
+nav a{
+
+display:block;
+
+}
+
+
+.certificate{
+
+display:block;
+
+}
+
+}
+
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#certificate">Certificates</a>
+<a href="#hobby">Hobbies</a>
+<a href="#goal">Goal</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+
+
+
+<header>
+
+<img src="1553.jpg" class="profile">
+
+<h1>Brintha M</h1>
+
+<p>B.Sc Artificial Intelligence and Data Science Student</p>
+
+<p>RD National Arts and Science College</p>
+
+</header>
+
+
+
+
+
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+
+I am Brintha M, currently pursuing 1st Year B.Sc Artificial Intelligence
+and Data Science at RD National Arts and Science College.
+I have completed PGDCA and I am interested in technology and IT field.
+
+</p>
+
+</section>
+
+
+
+
+
+
+
+<section id="education">
+
+<h2>Education</h2>
+
+
+<div class="card">
+
+10th Standard (2024)<br>
+356 / 500
+
+</div>
+
+
+<div class="card">
+
+12th Standard (2026)<br>
+505 / 600
+
+</div>
+
+
+<div class="card">
+
+B.Sc Artificial Intelligence and Data Science<br>
+RD National Arts and Science College
+
+</div>
+
+
+<div class="card">
+
+PGDCA Completed
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="card">HTML - Learning</div>
+<div class="card">CSS - Learning</div>
+<div class="card">JavaScript - Learning</div>
+<div class="card">AI & Data Science - Learning</div>
+<div class="card">Programming Skills - Learning</div>
+
+</section>
+
+
+
+
+
+
+
+
+<section>
+
+<h2>Achievements</h2>
+
+<p>
+
+🏆 Won many essay writing competitions<br><br>
+🏆 Received certificates for achievements
+
+</p>
+
+</section>
+
+
+
+
+
+
+
+
+<section id="certificate">
+
+<h2>Certificates</h2>
+
+
+<div class="certificate">
+
+<img src="pgdca.jpg">
+
+<br>
+
+<button onclick="openCertificate('pgdca.jpg')">
+View Certificate
+</button>
+
+</div>
+
+
+
+<div class="certificate">
+
+<img src="essay1.jpg">
+
+<br>
+
+<button onclick="openCertificate('essay1.jpg')">
+View Certificate
+</button>
+
+</div>
+
+
+
+
+<div class="certificate">
+
+<img src="essay2.jpg">
+
+<br>
+
+<button onclick="openCertificate('essay2.jpg')">
+View Certificate
+</button>
+
+</div>
+
+
+
+<div class="certificate">
+
+<img src="competition1.jpg">
+
+<br>
+
+<button onclick="openCertificate('competition1.jpg')">
+View Certificate
+</button>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="hobby">
+
+<h2>Hobbies</h2>
+
+
+<div class="card">
+
+🎨 Colouring and Creative Activities
+
+</div>
+
+
+<div class="card">
+
+📚 Learning New Technologies
+
+</div>
+
+
+<div class="card">
+
+✍️ Essay Writing
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="goal">
+
+<h2>My Goal</h2>
+
+
+<div class="card">
+
+🚀 To become a successful high-position IT professional by
+continuously learning new technologies, improving my skills,
+and building a successful career in the IT industry.
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>
+
+Name: Brintha M <br><br>
+
+Course: B.Sc Artificial Intelligence and Data Science
+
+</p>
+
+</section>
+
+
+
+
+
+
+<footer>
+
+© 2026 Brintha M Portfolio
+
+</footer>
+
+
+
+
+
+<script>
+
+
+function openCertificate(image)
+
+{
+
+window.open(image,"_blank");
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>
